@@ -1,0 +1,57 @@
+ZT AI plug-ins - third-party models and runtime
+
+isnetis.onnx                 Anime segmentation (ISNet), SkyTNT - https://github.com/SkyTNT/anime-segmentation
+                             Apache License 2.0 (Apache-2.0-LICENSE.txt)
+depth_anything_v2_small.onnx Depth Anything V2 Small, Yang et al. 2024 - https://github.com/DepthAnything/Depth-Anything-V2
+                             ONNX conversion from https://huggingface.co/onnx-community/depth-anything-v2-small
+                             Apache License 2.0 (Apache-2.0-LICENSE.txt)
+zt_lineart_a.onnx, _b.onnx   Informative Drawings, Chan, Durand, Isola 2022 - https://github.com/carolineec/informative-drawings
+                             MIT (InformativeDrawings-LICENSE.txt). Converted to ONNX with zt_ai/tools/export_models.py.
+zt_upscale_anime_x4.onnx     Real-ESRGAN realesr-animevideov3, Xintao Wang et al. - https://github.com/xinntao/Real-ESRGAN
+zt_upscale_x4.onnx           Real-ESRGAN realesr-general-x4v3
+zt_upscale_anime_best_x4.onnx Real-ESRGAN RealESRGAN_x4plus_anime_6B
+                             BSD 3-Clause (RealESRGAN-LICENSE.txt). Converted to ONNX, weights unchanged.
+zt_select_encoder.onnx,      MobileSAM, Zhang et al. 2023 - https://github.com/ChaoningZhang/MobileSAM (Apache License 2.0,
+zt_select_decoder.onnx       Apache-2.0-LICENSE.txt). ONNX export by Acly - https://huggingface.co/Acly/MobileSAM (MIT). Weights unchanged.
+zt_fill.onnx                 LaMa (big-lama), Suvorov et al. 2021 - https://github.com/advimman/lama
+                             ONNX export by Carve - https://huggingface.co/Carve/LaMa-ONNX
+                             Apache License 2.0 (Apache-2.0-LICENSE.txt). Weights unchanged.
+zt_fill_gpu.onnx             The same LaMa weights with two operators rewritten so they run on DirectML (GPU)
+                             (zt_ai/tools/lama_for_directml.py). Apache License 2.0. Weights unchanged.
+zt_retime.onnx               RIFE 4.26, Huang et al. (Practical-RIFE) - https://github.com/hzwer/Practical-RIFE (MIT, RIFE-LICENSE.txt)
+                             ONNX export from https://github.com/AmusementClub/vs-mlrt (external-models release). Weights unchanged.
+zt_eyes.onnx                 Anime eye detector (eye_detect_v1.0_s), deepghs - https://huggingface.co/deepghs/anime_eye_detection
+                             Licence: OpenRAIL, as stated on that page. Weights unchanged. Downloaded from that page, not from ZinkTools.
+zt_heads.onnx                Anime head detector (head_detect_v2.0_s), deepghs - https://huggingface.co/deepghs/anime_head_detection
+                             Licence: MIT, as stated on that page. Weights unchanged. Downloaded from that page, not from ZinkTools.
+                             Revision 06604feee81983792a57c21081e539c0ae229833, head_detect_v2.0_s/model.onnx
+                             44585386 bytes, SHA-256 6679f9b71192298bbf174d82e9e5581c3237b0c3dc67deace7cdbf686b070a00
+zt_coverage.onnx             Anime coverage detector, deepghs - https://huggingface.co/deepghs/anime_censor_detection
+                             Revision 0cf62fd6b28213b40ae0c0055f92e7ae6a96bdc2, censor_detect_v1.0_n/model.onnx
+                             12104146 bytes, SHA-256 029de0a116f6c3c73bde62d2a8354c78664795579858f3c8e28fc1b4633a891c
+                             MIT (DeepGHS-MIT.txt). Both detector files are unchanged and fetched from the author.
+zt_censor.onnx               Anime censor-area detector (censor_detect_v1.0_s), deepghs - https://huggingface.co/deepghs/anime_censor_detection
+                             Revision 0cf62fd6b28213b40ae0c0055f92e7ae6a96bdc2, censor_detect_v1.0_s/model.onnx
+                             44586353 bytes, SHA-256 2c2524824d7d320c5619a0a73702a2e2186f619067c823d211e94f7cfe489cba
+                             MIT (DeepGHS-MIT.txt). Weights unchanged. Downloaded from that page, not from ZinkTools.
+zt_anime_landmarks.onnx      HRNetV2-W18 anime facial landmarks, Copyright (c) 2021 hysts, MIT (AnimeLandmarks-MIT.txt).
+                             Weights: https://huggingface.co/hysts/anime-face-detector-hrnetv2
+                             Revision 9b3435248b26aeb82e2a8578fe9d86d5d57158af, model.safetensors, 38917560 bytes.
+                             Input SHA-256 e71271376406a743c01528a0460637fcc06e72aeeea583f85007cc72dc8b7a4a
+                             Local opset 17 heatmap export, no retraining, single 256x256 RGB crop.
+                             Export 38757295 bytes, SHA-256 af329901eb605d8902c5e42e6af7c9148b7538b76a00879bcd3e33d4c4891761
+                             Export tool: zt_ai/tools/export_anime_landmarks.py. Network source hysts/anime-face-detector
+                             98a9fb480fa04bdd96acbe4d98da191a898267f3 (vendored OpenMMLab source Apache-2.0).
+zt_real_faces.onnx           YuNet (2023mar), Copyright (c) 2020 Shiqi Yu, MIT (YuNet-MIT.txt).
+                             opencv/opencv_zoo revision 48b10fa505aeb51fbd127fc60a5c660040e823b7
+                             models/face_detection_yunet/face_detection_yunet_2023mar.onnx, unchanged.
+                             232589 bytes, SHA-256 8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4
+zt_style_enc.onnx            AdaIN style transfer (Huang & Belongie 2017), weights by Naoto Inoue - https://github.com/naoto0804/pytorch-AdaIN
+zt_style_dec.onnx            MIT (AdaIN-MIT.txt). vgg_normalised.pth (to relu4_1) and decoder.pth from that repository's release, unchanged;
+                             local opset 17 ONNX export, no retraining. Used by ZT Anime Comp > Show Look (AI).
+                             zt_style_enc.onnx 14042117 bytes, SHA-256 f7a410904e8b536df07326d8f37765635fa8547c7cd51ff9dfe14811e5821e3a
+                             zt_style_dec.onnx 14040378 bytes, SHA-256 0196cbd4e0c51fd8f7855a7c12f5f346bc5d4c60cb45434e8d78cf33185ec99b
+                             Show statistics in ZTFX_ShowLooks.h are averages measured from official trailers and openings;
+                             no frames from them are shipped.
+zt_ai_runtime.dll            ONNX Runtime 1.24.4 (DirectML build), Microsoft - MIT (Runtime-LICENSE.txt, ThirdPartyNotices.txt)
+DirectML.dll                 DirectML 1.15.4, Microsoft (DirectML-LICENSE.txt)

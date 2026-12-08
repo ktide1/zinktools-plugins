@@ -1,0 +1,15 @@
+ZT Auto Masker uses these open-source projects. Install.bat downloads them from their official sources;
+they are not included in this zip.
+
+See-through: Single-image Layer Decomposition for Anime Characters
+  Jian Lin, Chengze Li, Haoyun Qin, Kwun Wang Chan, Yanghua Jin, Hanyuan Liu, Stephen Chun Wang Choy,
+  Xueting Liu. ACM SIGGRAPH 2026.
+  Code: https://github.com/shitagaki-lab/see-through   (Apache License 2.0)
+  Weights (Hugging Face, CreativeML OpenRAIL++-M licence, including its use restrictions):
+    layerdifforg/seethroughv0.0.2_layerdiff3d
+    24yearsold/seethroughv0.0.1_marigold
+
+PyTorch (BSD-style licence), Hugging Face diffusers and transformers (Apache 2.0), and the other Python
+packages listed in engine\requirements-zt.txt, each under its own licence.
+
+By running Install.bat you download these and agree to their licences.

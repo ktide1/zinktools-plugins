@@ -1,0 +1,8 @@
+appearance_feature_extractor.onnx, motion_extractor.onnx, stitching.onnx and warping_spade.onnx
+are ONNX exports of the LivePortrait models (Guo et al., KwaiVGI), MIT License,
+https://github.com/KwaiVGI/LivePortrait. The exports come from
+https://huggingface.co/warmshao/FasterLivePortrait (MIT License).
+The expression slider offsets follow ComfyUI-AdvancedLivePortrait (PowerHouseMan, MIT License).
+Face cropping uses the OpenSeeFace landmark models described in LICENSE.txt; no InsightFace models are used.
+zt_upscale_x4.onnx is an ONNX export of Real-ESRGAN realesr-general-x4v3 (Xintao Wang et al.),
+BSD 3-Clause License, https://github.com/xinntao/Real-ESRGAN; see Upscaler-LICENSE.txt.

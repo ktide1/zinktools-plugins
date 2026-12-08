@@ -1,0 +1,11 @@
+build/
+build_*/
+*.aex
+*.plugin/
+__pycache__/
+*.pyc
+.DS_Store
+ZT_BUILD_REPORT.txt
+.sdk_path
+.failed
+build_*.log
