@@ -7,7 +7,7 @@ A retro 16-bit sprite aura drawn on a real pixel grid: flame tongues in a small 
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-11-22 |
 | Source | [`src/ZT_PixelAura.cpp`](../src/ZT_PixelAura.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

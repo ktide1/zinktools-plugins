@@ -7,7 +7,7 @@ ZT Watercolor repaints footage as a real watercolour, building flat transparent 
 | Category in AE | Effect > Zink Stylize |
 | Released | 2026-11-21 |
 | Source | [`src/ZT_Watercolor.cpp`](../src/ZT_Watercolor.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

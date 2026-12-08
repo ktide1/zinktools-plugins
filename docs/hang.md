@@ -7,7 +7,7 @@ ZT Hang strings a straight drawing between two pins so it sags, swings and settl
 | Category in AE | Effect > Zink Rig |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_Hang.cpp`](../src/ZT_Hang.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

@@ -7,7 +7,7 @@ ZT Sub Eraser removes burned-in subtitles and logos from footage. It finds the s
 | Category in AE | Effect > Zink Tools |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_SubEraser.cpp`](../src/ZT_SubEraser.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

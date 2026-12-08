@@ -7,7 +7,7 @@ Fire a swarm of homing missiles that fan out, corkscrew through depth and close 
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-11-21 |
 | Source | [`src/ZT_ItanoCircus.cpp`](../src/ZT_ItanoCircus.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

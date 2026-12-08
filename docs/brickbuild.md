@@ -7,7 +7,7 @@ ZT Brick Build rebuilds footage or a character out of plastic toy bricks with re
 | Category in AE | Effect > Zink Stylize |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_BrickBuild.cpp`](../src/ZT_BrickBuild.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

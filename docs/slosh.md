@@ -7,7 +7,7 @@ ZT Slosh fills a drawn bottle, glass or flask with liquid that stays level when 
 | Category in AE | Effect > Zink Rig |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_Slosh.cpp`](../src/ZT_Slosh.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

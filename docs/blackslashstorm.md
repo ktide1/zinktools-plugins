@@ -7,7 +7,7 @@ ZT Black Slash Storm builds clean vector slashes the way you would from shape la
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_BlackSlashStorm.cpp`](../src/ZT_BlackSlashStorm.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

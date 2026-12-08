@@ -7,7 +7,7 @@ ZT Stained Glass rebuilds your footage as a leaded stained glass window, cutting
 | Category in AE | Effect > Zink Stylize |
 | Released | 2026-11-21 |
 | Source | [`src/ZT_StainedGlass.cpp`](../src/ZT_StainedGlass.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

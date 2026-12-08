@@ -7,7 +7,7 @@ White doves with real feathers flying in 3D through the comp camera: wander, spi
 | Category in AE | Effect > Zink 3D |
 | Released | 2026-12-05 |
 | Source | [`src/ZT_DoveFlight3D.cpp`](../src/ZT_DoveFlight3D.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

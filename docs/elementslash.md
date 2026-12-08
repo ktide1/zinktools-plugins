@@ -7,7 +7,7 @@ Elemental sword slashes for After Effects: a razor-thin blade cut with a wake of
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-12-05 |
 | Source | [`src/ZT_ElementSlash.cpp`](../src/ZT_ElementSlash.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

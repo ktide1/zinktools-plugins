@@ -7,7 +7,7 @@ A brushed sumi-ink aura: tapered dry-brush strokes that rise and flick from the 
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-11-22 |
 | Source | [`src/ZT_InkAura.cpp`](../src/ZT_InkAura.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

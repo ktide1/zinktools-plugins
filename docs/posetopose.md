@@ -7,7 +7,7 @@ ZT Pose to Pose turns two drawings of a character into a hand-timed move: antici
 | Category in AE | Effect > Zink Rig |
 | Released | 2026-11-21 |
 | Source | [`src/ZT_PoseToPose.cpp`](../src/ZT_PoseToPose.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

@@ -7,7 +7,7 @@ Turns a character into a paper cut-out and flips, folds or pops it into a second
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-11-22 |
 | Source | [`src/ZT_PaperFlip.cpp`](../src/ZT_PaperFlip.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

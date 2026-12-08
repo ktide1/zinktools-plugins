@@ -99,7 +99,7 @@ for b in "$ROOT"/build_mac_x86_64/*.plugin; do
 done
 echo; echo "universal + signed: $N"
 echo "" >> "$REPORT"; echo "universal + signed: $N" >> "$REPORT"
-[ "$N" -gt 0 ] || { echo "Nothing to install. Send ZT_BUILD_REPORT.txt to Claude."; open -R "$REPORT"; pause; exit 1; }
+[ "$N" -gt 0 ] || { echo "Nothing to install. Open an issue at https://github.com/ktide1/zinktools-plugins/issues with ZT_BUILD_REPORT.txt attached."; open -R "$REPORT"; pause; exit 1; }
 
 # --- install -----------------------------------------------------------------
 VER=$(ls "$HOME/Library/Application Support/Adobe/After Effects" 2>/dev/null | sort -V | tail -1)
@@ -119,6 +119,6 @@ echo "installed $N plugins -> $DEST" | tee -a "$REPORT"
 
 echo
 echo "Done. Restart After Effects."
-echo "Send ZT_BUILD_REPORT.txt back to Claude so the failures can be fixed."
+[ -s "$ROOT/.failed" ] && echo "Some plug-ins failed. Open an issue at https://github.com/ktide1/zinktools-plugins/issues with ZT_BUILD_REPORT.txt attached."
 open -R "$REPORT"
 pause

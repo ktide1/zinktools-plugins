@@ -10,7 +10,7 @@ Ready-built Windows downloads (ZIP with the `.aex`, how-to and model fetcher): *
 ## The plug-ins
 
 Click a name for what it does, how to use it and how it works.
-`Win + Mac*` = builds on macOS from the same source with the Mac build below (*not yet tested on a Mac*).
+`Win + Mac*` = builds on macOS from the same source with the Mac build below (*built and render-tested on macOS, not yet run inside After Effects on a Mac*).
 
 | Plug-in | What it does | Menu | Released | Platforms |
 |---|---|---|---|---|
@@ -92,6 +92,7 @@ Click a name for what it does, how to use it and how it works.
 | `models/` | Credits and licences for every AI model (the model files are fetched, not stored here) |
 | `tools/get_models/` | PowerShell fetcher plus one list per AI plug-in (URL, size and SHA-256 of each file) |
 | `tools/automasker/` | Python engine for ZT Auto Masker |
+| `tools/mac_test_host/` | Command-line host that loads a Mac `.plugin` and renders frames without After Effects |
 
 ## Build on Windows
 
@@ -132,7 +133,15 @@ Swap `models_matte.txt` for the plug-in you built (one list per AI plug-in), the
 ## Build on macOS
 
 47 of the plug-ins build on macOS from the same `.cpp` files (no Mac fork). The AI plug-ins, ZT RiSirius and ZT Auto Masker are
-Windows only. **These Mac builds have not been tested on a Mac yet** - please open an issue if one fails.
+Windows only.
+
+**What has been checked on a Mac (macOS 26.7, Apple clang 21):** all 47 build with no errors for Intel (x86_64) and
+Apple Silicon (arm64). The Intel bundles were loaded by a small test host ([tools/mac_test_host](tools/mac_test_host)) that drives them the way After Effects does
+(set-up, controls, render) on six real 480x270 frames. All 47 loaded with the same controls as on Windows, and 45 gave
+pixel-identical frames to the Windows build. ZT Heaven Light differs because it renders clouds on the GPU with DirectX on
+Windows and on the processor on a Mac (same look, slightly softer clouds); ZT Sub Eraser differs on about 0.04% of pixels.
+**Not yet checked:** running inside After Effects on a Mac, and running the Apple Silicon bundles (the test Mac was
+Intel). Please open an issue if a plug-in fails.
 
 You need the Xcode Command Line Tools, CMake and the After Effects SDK for macOS (same Adobe page). In Terminal:
 

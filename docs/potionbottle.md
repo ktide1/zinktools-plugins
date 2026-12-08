@@ -7,7 +7,7 @@ A glass potion bottle with liquid that keeps its volume, stays level and sloshes
 | Category in AE | Effect > Zink 3D |
 | Released | 2026-12-05 |
 | Source | [`src/ZT_PotionBottle.cpp`](../src/ZT_PotionBottle.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

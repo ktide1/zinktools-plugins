@@ -7,7 +7,7 @@ A cursed-energy aura moved by a real fluid simulation. It wraps a fist, an arm, 
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-12-07 |
 | Source | [`src/ZT_CursedEnergy.cpp`](../src/ZT_CursedEnergy.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

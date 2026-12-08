@@ -7,7 +7,7 @@ A heaven-opening sky: volumetric 3D clouds part around a light source, god rays 
 | Category in AE | Effect > Zink Light |
 | Released | 2026-12-05 |
 | Source | [`src/ZT_HeavenLight.cpp`](../src/ZT_HeavenLight.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 
@@ -79,7 +79,8 @@ IF THE EFFECT DOES NOT APPEAR
 
 * The clouds render on the graphics card (DirectX 11). With no suitable
   graphics card the effect switches to the processor by itself; it is slower
-  but looks the same.
+  but looks the same. On a Mac the clouds always render on the processor
+  (there is no DirectX), at a lower internal resolution, so they are a little softer.
 
 * An older Zink Tools release left in the Plug-ins folder can stop After
   Effects loading anything at all. Remove it first.

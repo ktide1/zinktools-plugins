@@ -7,7 +7,7 @@ A rhythm-game note highway in 3D: neon arrows, target rings and hold notes spawn
 | Category in AE | Effect > Zink 3D |
 | Released | 2026-11-20 |
 | Source | [`src/ZT_BeatNotes3D.cpp`](../src/ZT_BeatNotes3D.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

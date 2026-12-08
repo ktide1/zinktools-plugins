@@ -7,7 +7,7 @@ Wraps a cut-out character in neon contour lines built from its silhouette: offse
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-11-20 |
 | Source | [`src/ZT_NeonTrace.cpp`](../src/ZT_NeonTrace.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

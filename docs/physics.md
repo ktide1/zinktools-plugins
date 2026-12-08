@@ -7,7 +7,7 @@ ZT Physics makes cutout artwork lag, overshoot and settle when the layer, its pa
 | Category in AE | Effect > Zink Rig |
 | Released | 2026-11-21 |
 | Source | [`src/ZT_Physics.cpp`](../src/ZT_Physics.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

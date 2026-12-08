@@ -7,7 +7,7 @@ Draws ornate magic circles over your footage in 3D: 11 designs whose inner and o
 | Category in AE | Effect > Zink Anime FX |
 | Released | 2026-12-05 |
 | Source | [`src/ZT_MagicCircle.cpp`](../src/ZT_MagicCircle.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

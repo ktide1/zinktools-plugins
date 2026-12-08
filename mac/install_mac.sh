@@ -3,6 +3,7 @@
 #
 #   ./install_mac.sh [AE_version]
 #   ZT_ARCH=arm64 ./install_mac.sh          pick a specific arch's build dir
+#                                           (default: universal if built, else this Mac's arch)
 #
 # ONE DESTINATION, AND THE OLD INSTALL IS REMOVED FIRST.
 #
@@ -18,10 +19,16 @@
 # in the application folder from a previous run is removed.
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
-ARCH="${ZT_ARCH:-$(uname -m)}"
-TAG=$(echo "$ARCH" | tr -d ';' | tr ';' '_')
-BUILD="$HERE/../build_mac_$TAG"
-[ -d "$BUILD" ] || BUILD="$HERE/../build_mac"
+# Universal bundles (made by lipo_universal.sh) are preferred when present and
+# no arch is asked for: they run on Intel and Apple Silicon alike.
+if [ -z "${ZT_ARCH:-}" ] && ls "$HERE/../build_mac_universal/"*.plugin >/dev/null 2>&1; then
+  ARCH=universal; BUILD="$HERE/../build_mac_universal"
+else
+  ARCH="${ZT_ARCH:-$(uname -m)}"
+  TAG=$(echo "$ARCH" | tr -d ';' | tr ';' '_')
+  BUILD="$HERE/../build_mac_$TAG"
+  [ -d "$BUILD" ] || BUILD="$HERE/../build_mac"
+fi
 
 VER="${1:-}"
 if [ -z "$VER" ]; then

@@ -7,7 +7,7 @@ ZT Rip Clean repairs low quality anime rips in one effect: it smooths block arti
 | Category in AE | Effect > Zink Tools |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_RipClean.cpp`](../src/ZT_RipClean.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 

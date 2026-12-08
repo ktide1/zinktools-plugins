@@ -7,7 +7,7 @@ ZT Claymation redraws footage as stop motion clay: colours become sculpted piece
 | Category in AE | Effect > Zink Stylize |
 | Released | 2026-11-26 |
 | Source | [`src/ZT_Claymation.cpp`](../src/ZT_Claymation.cpp) |
-| Platforms | Windows; macOS build provided (untested on a Mac) |
+| Platforms | Windows; macOS (built and render-tested on macOS 26, not yet run inside After Effects on a Mac) |
 
 ## Build only this plug-in
 
