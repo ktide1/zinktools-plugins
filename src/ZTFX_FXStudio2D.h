@@ -25,7 +25,7 @@
  *                     (engRibbon), even-slots-plus-jitter radial fans
  *                     (engRadial), the full-cycle life offsets of engShard, and
  *                     the "sustain runs off the drawing clock" rule.
- *   ZTFX_AnimeSmoke.h NOT included.  What the author liked there - closed shapes
+ *   ZTFX_AnimeSmoke.h NOT included.  What zinksooo liked there - closed shapes
  *                     pushed through large coherent wave-warp fields - is the
  *                     `wobble` domain warp every layer gets (fxsWarp below).
  *   ZTFX_Geo3D.h / ZTFX_CamAE.h  included; all camera placement goes through

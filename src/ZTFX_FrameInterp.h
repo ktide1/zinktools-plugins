@@ -1,7 +1,7 @@
 #pragma once
 // ZTFX_FrameInterp.h - Twixtor/flowframes-style in-between frames for ZT Auto Velocity.
 //
-// Smooth slow motion needs two things (2026-11-23: "flowframed, twixed, no dead frames"):
+// Smooth slow motion needs two things (zinksooo, 2026-11-23: "flowframed, twixed, no dead frames"):
 //  1. DEAD FRAMES OUT. Anime is drawn on 2s/3s: a drawing repeats for 2-3 source frames. Slowing that
 //     down holds one drawing for 6-9 output frames (the low-fps look). So we interpolate between UNIQUE
 //     drawings: the hold run [A, B) counts as one drawing, and the in-between position is (fs - A) / (B - A).
