@@ -5,6 +5,10 @@ between 8 November and 7 December 2026. Anime FX, rigs, stylize looks, 3D and AI
 eye finding, retime). Every plug-in is the same code as the free download on zinktools.com, with no licence
 key or activation.
 
+**Is it safe?** See [SAFETY.md](SAFETY.md): what every plug-in uses, file hashes, and a script to check the downloads yourself.
+
+**New: the Studio effects** (Fire, Blast, Lightning, Water, Slash, Shockwave, Blood, Glass, Splash, Spark, Weapon, Smoke, Film Burn, Before After) are listed in [studios/](studios/README.md) with how-tos and their safety check. Their source is not published.
+
 Ready-built Windows downloads (ZIP with the `.aex`, how-to and model fetcher): **https://zinktools.com/plugins**
 
 ## The plug-ins
